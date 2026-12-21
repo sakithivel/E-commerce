@@ -1,0 +1,161 @@
+.header-container{
+    width: 100%;
+    background-color: rgb(18, 17, 17);
+    height: 90px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.scroll-container{
+    height: 40px;
+    display: flex;
+    align-items:center;
+    font-size: 15px;
+    font-weight:700;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+}
+.back{
+  background-color: aliceblue;
+  height: 2000px;
+}
+
+
+
+
+
+
+
+
+
+.login-wrapper {
+  min-height: 100vh;
+  background-color: #ececec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-card {
+  background-color: #efefef;
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 36px 32px;
+  border-radius: 16px;
+  border: 1px solid #e4e4e4;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.3px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 32px 0;
+}
+
+.input-label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.phone-input-group {
+  display: flex;
+  align-items: center;
+  height: 52px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background-color: #ececec;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.phone-input-group:focus-within {
+  border-color: #000000;
+}
+
+.country-code {
+  padding: 0 16px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  border-right: 1px solid #d1d5db;
+  user-select: none;
+}
+
+.mobile-input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0 16px;
+  font-size: 15px;
+  color: #111827;
+  outline: none;
+}
+
+.mobile-input::placeholder {
+  color: #8c939d;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 12.5px;
+  margin: 8px 0 0 0;
+}
+
+.otp-button {
+  width: 100%;
+  height: 52px;
+  margin-top: 20px;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.otp-button:hover {
+  background-color: #1f1f1f;
+}
+
+.otp-button:active {
+  transform: scale(0.99);
+}
+
+.terms-text {
+  text-align: center;
+  font-size: 12px;
+  color: #6b7280;
+  margin: 24px 0 0 0;
+}
