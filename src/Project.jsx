@@ -1,37 +1,38 @@
-import React from 'react'
-import {FiSearch, FiShoppingBag, FiUser, FiHeart} from 'react-icons/fi'
-import {Link} from 'react-router'
+import React from 'react';
+import './Project.css';
+import {FiSearch,FiShoppingBag,FiUser,FiHeart} from 'react-icons/fi';
+import { Link } from 'react-router-dom';
+ 
 
-const Project =()=>{
-
-    return(
+function Project(){
+    return (
         <>
-            <div className='scroll-container'>
-                <marquee>Free shipping. Easy Exchange Available.           200/- Advance Required For Confirmation</marquee>
-            </div>
+            <div className='scroll-container'/>
+            <marquee>Free shipping. Easy Exchange Available. 200/- Advance Required For Confirmation</marquee>
             <div className='header-container'>
-                <div className='logo'>
-                    <img height= '76px' src="https://cdn.cartpe.in/images/store_logo_sm/69906fd20664a.jpeg"/>
+                <div>
+                    <img height="80px" src="https://cdn.cartpe.in/images/store_logo_sm/69906fd20664a.jpeg" alt="Shopping Zone Logo" />
                 </div>
                 <div>
                     <div className='menu'>
-                        <Link to='/'>home</Link>
-                        <Link to='/shop'>shop</Link>
-                        <Link to='/category'>category</Link>
-                        <Link to='/AddProduct'>AddProduct</Link>
-                        <Link to='/Login'>Login</Link>
-
-
+                        <Link to="/">HOME</Link>
+                        <Link to="Shop">SHOP</Link>
+                        <Link to="/category">CATEGORY</Link>
+                        <Link to="/AddProduct">AddProduct</Link>
+                    </div>
+                    <div className="icons">
+                        
+                        <Link style={{color:"white",textDecoration:"none",fontSize:"17px",fontWeight:900}} to='/add-product'></Link>
                     </div>
                 </div>
-                <div className='icons'>
-                    <FiSearch/>
-                    <FiUser/>                    
-                    <FiHeart/>
-                    <FiShoppingBag/>
-                    <Link to='/AddProduct'>+</Link>
+                <div>
+                    <Link to="/search" style={{color:"white"}}><FiSearch/></Link>
+                    <FiUser/>
+                    <Link to="/like" style={{color:"white"}}><FiHeart/></Link>
+                    <Link to="/cart" style={{color:"white"}}><FiShoppingBag/></Link>    
+                    <Link to="/login" style={{color:"white"}}><FiUser/></Link>
                 </div>
-            </div> 
+            </div>
         </>
     )
 }

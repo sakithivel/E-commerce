@@ -1,0 +1,99 @@
+/* Top announcement marquee bar */
+marquee {
+  background-color: #111111;
+  color: #3b9ae1; /* Matches the blue in your Shopping Zone logo */
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 0;
+  letter-spacing: 0.4px;
+  display: block;
+  border-bottom: 1px solid #222222;
+}
+
+/* Main black navbar container */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000000; /* Matches your logo's pure black background */
+  padding: 10px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo image */
+.header-container > div:first-child img {
+  height: 70px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Center navigation menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu a:hover {
+  color: #3b9ae1; /* Blue hover highlight matching logo */
+  border-bottom-color: #3b9ae1;
+}
+
+/* Right-side action icons (Search, Heart, Cart, User) */
+.header-container > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.header-container > div:last-child a,
+.header-container > div:last-child svg {
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.header-container > div:last-child a:hover,
+.header-container > div:last-child svg:hover {
+  color: #3b9ae1;
+  transform: scale(1.12);
+}
+
+/* Responsive layout for tablets and mobile */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 14px;
+    padding: 14px 20px;
+  }
+
+  .menu {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu a {
+    font-size: 13px;
+  }
+}
